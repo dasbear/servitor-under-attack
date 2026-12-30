@@ -16,8 +16,6 @@ a showable artifact for a specific, measured gap in what those postings ask for.
   log-secrets-hunter, ai-triage-eval-bench, intel-to-detection-pipeline,
   agent-identity-census
 
-Intended home: gitlab.dasbear.net (private). The GitLab projects could not be
-created on 2026-12-23 — the `claude` glab account on devbox1 cannot create
-projects in the `dasbear` personal namespace (API: 400 `namespace: is not valid`) —
-so this repo was scaffolded locally with the same content and can be pushed
-unchanged once the projects exist.
+Home: https://github.com/dasbear/servitor-under-attack (public). Scaffolded
+locally on 2026-12-23 and published to GitHub on 2026-12-29 as part of Dylan's
+GitLab→GitHub migration.
